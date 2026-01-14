@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.tertiary_button {
+	@apply bg-slate-500 hover:bg-slate-600 text-white font-semibold rounded-lg cursor-pointer;
+}
+
+.swal2-container {
+  z-index: 20000 !important;
+}
